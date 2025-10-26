@@ -1,0 +1,6 @@
+Prestamos activos: 
+Nombre del prestamo: juan
+Fecha Prestamo: 2025-10-10
+Fecha devolucion: 2026-10-10
+ID del equipo: 2
+Estado del prestamo: Activo
